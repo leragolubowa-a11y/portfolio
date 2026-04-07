@@ -1,0 +1,21 @@
+<svg width="1920" height="637" viewBox="0 0 1920 637" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4013_120)">
+<g filter="url(#filter0_g_4013_120)">
+<path d="M1253.96 -29.9004C1206.07 302.636 961.442 478.409 694.435 563.125C428.568 647.479 127.501 647.064 -69 621.489L-51.7051 488.61C132.127 512.536 412.26 512.07 653.91 435.399C894.419 359.091 1083.62 212.863 1121.33 -49L1253.96 -29.9004Z" fill="black"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_g_4013_120" x="-92" y="-72" width="1368.96" height="731.548" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.052631579339504242 0.052631579339504242" numOctaves="3" seed="1671" />
+<feDisplacementMap in="shape" scale="46" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_4013_120">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<clipPath id="clip0_4013_120">
+<rect width="1920" height="637" fill="white"/>
+</clipPath>
+</defs>
+</svg>

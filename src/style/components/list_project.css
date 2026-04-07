@@ -1,0 +1,16 @@
+.list_items{
+    padding-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.list_item a h3{
+    color: var(--white);
+}
+
+.list_itemss{
+    padding-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}

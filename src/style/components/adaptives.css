@@ -1,0 +1,51 @@
+@media screen and (max-width: 850px){
+.header_content{
+    width: 100%;
+}
+.navigation {
+    padding-top: 80px;
+    padding-right: 0px;
+    display: flex;
+gap: 8vw;
+    padding-bottom: 16px;
+}
+.navigation{
+    flex-wrap: wrap;
+}
+.list_items{
+    grid-template-columns: repeat(1, 1fr);
+}
+.eifwj,
+.disabled_img_abouttt{
+    display: none;
+}
+.disabled_img_project_page img{
+    display: none !important;
+}
+
+.hard_skills,
+.soft_skills{
+        display: grid;
+    grid-template-columns: repeat(1, 1fr) !important;
+    gap: 32px;
+}
+ul {
+list-style-type: disc;
+margin: 0;
+padding-left: 30px !important;
+}
+.text_aboutddd{
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.disabled_img img{
+    display: none;
+}
+}
+@media screen and (max-width: 450px){
+
+}

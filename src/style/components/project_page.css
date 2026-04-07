@@ -1,0 +1,27 @@
+body{
+    background-color: var(--white);
+}
+.navigation li a h4{
+    color: var(--black);
+}
+
+.header_content{
+    border-bottom: 2px solid var(--black);
+}
+
+.project_stroke{
+    position: relative;
+    z-index: 0;
+}
+
+.project_stroke img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(0, -40%);
+}
+.project_more{
+    padding: 80px 30px 30px 30px;
+    background-color: var(--black);
+    color: var(--white);
+}

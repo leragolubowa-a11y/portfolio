@@ -1,0 +1,12 @@
+.textbut{
+       cursor: pointer;
+    text-decoration: underline;
+    color: var(--black);
+    transition: all 0.3s ease;
+}
+.textbut:hover{
+    color: var(--prymary);
+}
+.textbut:active{
+    opacity: 0.6;
+}

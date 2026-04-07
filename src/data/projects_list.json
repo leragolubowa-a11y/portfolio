@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "title": "Логобук",
+        "promo_img": "src/assests/img/logobook.png",
+        "img_project": [
+            "src/assests/img/logobook/1.png",
+            "src/assests/img/logobook/2.png",
+            "src/assests/img/logobook/3.png",
+            "src/assests/img/logobook/4.png",
+            "src/assests/img/logobook/5.png"
+        ],
+        "line_paint": "src/assests/img/logobook/0.1.png",
+        "description_project": "Логобук - это учебный проект, направленный на отработку навыков логотипостроения в разных стилях. В рамках проекта было разработано 9 логотипов, каждый из которых выполнен в определенной технике.",
+        "tasks": "Требовалось создать серию логотипов в разных техниках, чтобы освоить разнообразные подходы к логотипостроению. Необходимо было выполнить логотипы в реалистичной, мультяшной, концептуальной, геометричной и рукописной стилистиках.",
+        "year_project": "2025"
+    },
+    {
+        "id": 2,
+        "title": "Фирменный стиль для пекарни",
+        "promo_img": "src/assests/img/fr_style.png",
+        "img_project": [
+            "src/assests/img/fr_style/1.png",
+            "src/assests/img/fr_style/2.png",
+            "src/assests/img/fr_style/3.png",
+            "src/assests/img/fr_style/4.png"
+        ],
+        "line_paint": "src/assests/img/fr_style/0.1.png",
+        "description_project": "Фирменный графический стиль для пекарни - проект по разработке визуальной идентификации бренда. Созданы цветовая палитра, паттерн и дизайн наклеек.",
+        "tasks": "Разработать целостное визуальное решение, отражающее атмосферу пекарни, включающее подбор цветовой гаммы, создание фирменного паттерна и оформление наклеек.",
+        "year_project": "2023"
+    },
+    {
+        "id": 3,
+        "title": "Посты в соц сети",
+        "promo_img": "src/assests/img/post_sochial_network.png",
+        "img_project": [
+            "src/assests/img/post_sochial_network/1.png",
+            "src/assests/img/post_sochial_network/2.png",
+            "src/assests/img/post_sochial_network/3.png",
+            "src/assests/img/post_sochial_network/4.png",
+            "src/assests/img/post_sochial_network/5.png",
+            "src/assests/img/post_sochial_network/6.png"
+        ],
+        "line_paint": "src/assests/img/post_sochial_network/0.1.png",
+        "description_project": "Серия постов для социальных сетей — это проект по разработке визуального контента для компании из сферы строительства и ремонта. В рамках проекта созданы графические материалы для продвижения услуг",
+        "tasks": "Требовалось разработать узнаваемый стиль постов, адаптированный под тематику компании. Необходимо было подготовить серию макетов, каждый из которых наглядно демонстрирует конкретную услугу, сочетая информативность и визуальную привлекательность.",
+        "year_project": "2023"
+    },
+    {
+        "id": 4,
+        "title": "Концепция для зооробота",
+        "promo_img": "src/assests/img/petto.png",
+        "img_project": [
+            "src/assests/img/peto/1.png",
+            "src/assests/img/peto/2.png",
+            "src/assests/img/peto/3.png",
+            "src/assests/img/peto/4.png"
+        ],
+        "line_paint": "src/assests/img/peto/0.1.png",
+        "description_project": "Робот PETO — проект по разработке концепции и визуального образа зооробота-помошника. Созданы схема и макет робота, плакат, а также экраны мобильного приложения для управления устройством.",
+        "tasks": "Разработать целостную визуальную концепцию продукта, включающую внешний облик робота, презентационный плакат и интерфейс приложения, отражающий характер и функциональность устройства.",
+        "year_project": "2023"
+    },
+    {
+        "id": 5,
+        "title": "Брендбук для туристического бренда Владивосток",
+        "promo_img": "src/assests/img/vladic.png",
+        "img_project": [
+            "src/assests/img/vladic/1.png",
+            "src/assests/img/vladic/2.png",
+            "src/assests/img/vladic/3.png",
+            "src/assests/img/vladic/4.png",
+            "src/assests/img/vladic/5.png", 
+            "src/assests/img/vladic/6.png",
+            "src/assests/img/vladic/7.png"
+        ],
+        "line_paint": "src/assests/img/vladic/0.1.png",
+        "description_project": "Брендбук для турбренда «Владивосток» - это учебный командный проект, направленный на разработку полноценной айдентики для туристического направления. В рамках проекта была создана визуальная идентичность, включающая логотип, цветовую палитру, типографику, паттерны и набор носителей.",
+        "tasks": "Требовалось разработать целостный образ бренда, отражающий атмосферу и узнаваемые черты Владивостока. Необходимо было создать логотип, фирменный стиль и брендбук, а также подготовить презентацию проекта с обоснованием концепции и визуальными решениями.",
+        "year_project": "2025"
+    }
+]

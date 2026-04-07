@@ -1,0 +1,268 @@
+@import './components/buttons.css';
+@import './fonts/fonts.css';
+@import './components/header.css';
+@import './components/footer.css';
+@import './components/adaptives.css';
+@import './components/list_project.css';
+body{
+    margin: 0 auto;
+    max-width: 1680px;
+    background-color: var(--prymary);
+}
+html, body {
+  overflow-x: hidden;
+}
+
+:root{
+    --prymary: #525367;
+    --black: #000000;
+    --white: #FFFFFF;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+a{
+    text-decoration: none !important;
+}
+ul{
+    list-style: none;
+}
+.hero_container{
+    color: var(--white);
+    padding-top: 50px;
+}
+.img_project_list,
+.disabled_img{
+    z-index: 0;
+    position: relative;
+}
+.disabled_img img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(0, 20%);
+}
+.disabled_img_about{
+    z-index: 0;
+    position: relative;
+}
+.disabled_img_abouttt{
+     z-index: 5;
+    position: relative;
+}
+.disabled_img_abouttt img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(0, -20%);
+}
+
+.disabled_img_project_page{
+    z-index: 0;
+    position: relative;
+}.disabled_img_project_page img{
+    mix-blend-mode: difference;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(0, -30%);
+}
+
+
+.hero_container{
+    position: relative;
+    z-index: 10;
+        padding: 30px;
+}
+.project_list{
+    background-color: var(--black);
+}
+.title_block h2{
+    color: var(--white);
+}
+.project_list{
+    padding: 80px 30px 80px 30px;
+}
+
+.img_project_list img{
+    position: absolute;
+    top: 0;
+    left: 0;
+transform: translate(108%, -3%);
+}
+
+.list_container{
+    position: relative;
+    z-index: 10;
+}
+
+.foooter_container{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: var(--prymary);
+}
+.footer_content h1{
+    color: white !important;
+}
+.footer_content{
+    padding: 30px;
+}
+
+.links a{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: var(--white);
+}
+
+.block_about_project{
+    background-color: var(--white);
+}
+.project_img,
+.hero_block_project{
+    padding: 30px;
+}
+.project_img{
+    background-color: var(--black);
+}
+.text_aboutddd{
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.eifwj{
+    position: relative;
+    z-index: 0 !important;
+}
+.about_project h3{
+    padding-bottom: 16px;
+}
+.eifwj img{
+z-index: 0 !important;
+width: 155vw;
+
+margin-left: -100px;
+
+}
+
+
+.skills_container {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 30px;
+}
+
+/* текст */
+.text_block {
+    position: relative;
+    z-index: 10;
+    width: 900px;
+}
+
+/* сетка скиллов */
+.hard_skills,
+.soft_skills{
+        display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+/* контейнер кнопок */
+.buttons_skills {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 48px;
+}
+
+/* отступ */
+.skills_list {
+    padding-top: 40px;
+}
+
+/* =========================
+   КНОПКИ
+========================= */
+
+.skill-btn {
+    position: relative;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.skill-btn:hover {
+    opacity: 0.7;
+}
+
+/* underline (скрыт по умолчанию) */
+.underline {
+    width: 100%;
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: all 0.35s ease;
+}
+
+/* активный underline */
+.skill-btn.active .underline {
+    opacity: 1;
+    transform: scaleX(1);
+}
+
+/* лёгкий hover эффект */
+.skill-btn:hover .underline {
+    opacity: 0.4;
+    transform: scaleX(1);
+}
+
+/* =========================
+   СКИЛЛЫ (АНИМАЦИЯ)
+========================= */
+
+.skill-content {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.35s ease;
+    position: absolute;
+    width: 100%;
+}
+
+/* активный блок */
+.skill-content.active {
+    opacity: 1;
+    transform: translateY(0);
+    position: relative;
+}
+
+/* скрытые */
+.hidden {
+    display: none;
+}
+
+/* =========================
+   ЭЛЕМЕНТЫ СКИЛЛОВ
+========================= */
+
+.itemskill {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.griditemss {
+    position: relative;
+}
+
+/* =========================
+   АДАПТИВ (бонус)
+========================= */
+
+@media (max-width: 900px) {
+    .griditemss {
+        grid-template-columns: 1fr;
+    }
+
+    .text_block {
+        width: 100%;
+    }
+}
